@@ -6,4 +6,4 @@
 * [Отчет p3express](https://github.com/ZenyaKonyaev/bmstu_team-dev/wiki/P3EXPRESS)
 * [Команда](https://github.com/ZenyaKonyaev/bmstu_team-dev/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0)
 * [REPT](https://github.com/ZenyaKonyaev/bmstu_team-dev/wiki/REPT-%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0)
-* [The Twelve-Factor App](https://github.com/ZenyaKonyaev/bmstu_team-dev/wiki)
+* [The Twelve-Factor App](https://github.com/ZenyaKonyaev/bmstu_team-dev/wiki/The-Twelve%E2%80%90Factor-App)
