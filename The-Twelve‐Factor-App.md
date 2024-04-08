@@ -1,0 +1,2 @@
+<img width="1127" alt="image" src="https://github.com/ZenyaKonyaev/bmstu_team-dev/assets/61405938/218a44a1-536c-4bfd-a4ab-1fb6c768fc69">
+Вывод: 10 критериев из 12 выполнены, еще один критерий будет добавлен в будущем. В целом, проект удовлетворяет требованиям The Twelve-Factor App.
